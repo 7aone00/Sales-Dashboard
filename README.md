@@ -40,6 +40,12 @@ An interactive dashboard was designed in Power BI to visualize the data and prov
 
 ---
 
+## Dashboard Preview
+
+![Dashboard](<لقطة شاشة 2026-03-14 114538.png>)
+
+---
+
 ## Dashboard Features
 
 * KPI cards showing key business metrics
@@ -83,5 +89,6 @@ This project was built to practice:
 
 ## Author
 
-Hassan Abdulkarim
-Aspiring Data Analyst
+**Hassan Kona**  
+Data Analyst & Automation Specialist  
+GitHub: [7aone00](https://github.com/7aone00)
